@@ -35,7 +35,7 @@ Step 7: Display each character along with its corresponding Huffman code.
 
 ```
 
-input_string = "huffman coding"
+input_string = "SWETHA"
 
 frequency = {}
 for char in input_string:
@@ -82,7 +82,8 @@ for char, code in huffman_codes.items():
 ## Output
 
 
-<img width="371" height="242" alt="image" src="https://github.com/user-attachments/assets/fd487d40-b5be-47f8-ac61-81ff06241041" />
+<img width="326" height="232" alt="image" src="https://github.com/user-attachments/assets/f736707b-2476-490f-a826-359197809c88" />
+
 
 ## Result
 
